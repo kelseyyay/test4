@@ -1,0 +1,43 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Hit N Run</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="article">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="about.html"><img src="images/logo.png" alt="Logo"></a>
+        </div>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="f1.html">FORMULA 1</a>
+            <a href="nfl.html">NFL</a>
+            <a href="nhl.html" class="active">NHL</a>
+            <a href="about.html">ABOUT US</a>
+        </nav>
+    </header>
+    <div class="contentbar">NEWS FEATURING: _____</div>
+    <article class="content">
+        <h1>LOREM IPSUM</h1>
+        <img src="images/nhlart1.webp" alt="">
+        <p>
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+            ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillu
+        </p>
+        <p>
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+            dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+            ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillu 
+        </p>
+    </article>
+    </section>
+    <footer>
+        Project made by Group-3 from 9-Cesium
+    </footer>
+</body>
+</html>
